@@ -1,8 +1,14 @@
-# Electron + React + Vite Starter Project
+# Electron + React + Express Boilerplate
 
----
+This is a minimal boilerplate for building desktop applications using Electron, React, and Express. The application comes with a built-in Express backend server that starts automatically with the Electron application.
 
-This repository provides a  starter template for building **desktop applications with Electron, React, and Vite**. It's set up using **Electron Forge's official Vite template**, offering a fast and efficient development experience with hot-reloading and optimized bundling as shown in the following [Tutorial](https://youtu.be/XmSQtyPjbxY).
+## Features
+
+- 🚀 Electron for desktop application
+- ⚛️ React for frontend UI
+- 🔄 Express backend server
+- 🛣️ React Router for navigation
+- 🔌 Integrated backend API
 
 
 ## Watch the Tutorial on Youtube:
